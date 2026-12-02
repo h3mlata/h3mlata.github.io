@@ -8,7 +8,7 @@
 - Zero Gravity Scholarship and Sutton Trust Careers Skills Bursary (2023–2026).
 
 - Winner, The Oxford Scientist Schools’ Science Writing Competition (2022).
-- 
+
 - Your Parks Bristol Award for Youth Volunteering (2022); Bristol Eastside Community Trust “Thank
 You” Award (2022, 2023).
 
